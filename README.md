@@ -169,3 +169,12 @@ across more threads (split-K) or giving them smaller tiles.
 
 The code here (Python, C, shaders) is MIT, see `LICENSE`. The model is FUTO's and is not included. See
 `NOTICE.md` for its license and the uses it forbids.
+
+## Related projects
+
+More from [tarelerulz](https://github.com/tarelerulz) (offline speech and AI on the Raspberry Pi 400):
+
+- [gpu-port-kit](https://github.com/tarelerulz/gpu-port-kit): tools and measured results for porting models to the Pi 4/400 GPU (Vulkan, V3D)
+- [oido](https://github.com/tarelerulz/oido): offline speech-to-text for the Raspberry Pi 400 and Android phones
+- [oido-streaming](https://github.com/tarelerulz/oido-streaming): live streaming dictation code for oido on the Pi 400 GPU
+- [pi400-ai-notes](https://github.com/tarelerulz/pi400-ai-notes): measured results for local speech, text-to-speech and LLMs on a Pi 400
